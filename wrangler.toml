@@ -13,7 +13,7 @@ binding = "DB"
 database_name = "tn-studio-inquiries"
 # Create with: pnpm dlx wrangler d1 create tn-studio-inquiries
 # Then replace this value with the database_id from Cloudflare.
-database_id = "REPLACE_WITH_CLOUDFLARE_D1_DATABASE_ID"
+database_id = "b7b020f4-0661-429f-9bf8-12876a967cd3"
 migrations_dir = "migrations"
 
 [[r2_buckets]]
