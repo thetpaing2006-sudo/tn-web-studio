@@ -38,7 +38,6 @@
   <!-- Navbar -->
   <header class="sticky top-0 z-40 bg-white/90 dark:bg-[#0F172A]/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <!-- Brand Logo -->
       <a href="#" class="flex items-center gap-3 group">
         <div class="w-10 h-9 rounded-lg border-2 border-slate-900 dark:border-white flex flex-col justify-between p-1.5 transition-transform group-hover:scale-105">
           <div class="flex gap-1">
@@ -56,7 +55,6 @@
         </div>
       </a>
 
-      <!-- Navigation Links -->
       <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600 dark:text-slate-300">
         <a href="#demos" data-i18n="nav_demos" class="hover:text-brand-emerald transition">Live Demos</a>
         <a href="#packages" data-i18n="nav_packages" class="hover:text-brand-emerald transition">Packages</a>
@@ -64,17 +62,13 @@
         <a href="#order" data-i18n="nav_order" class="hover:text-brand-emerald transition">Order Now</a>
       </nav>
 
-      <!-- Actions -->
       <div class="flex items-center gap-2 sm:gap-3">
-        <!-- Language Switcher (Default: EN) -->
-        <button id="langToggle" type="button" class="px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-brand-emerald text-xs font-bold tracking-wide transition">
+        <button id="langToggle" type="button" class="px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 hover:border-brand-emerald text-xs font-bold tracking-wide transition cursor-pointer">
           <span id="langBadge" class="text-brand-emerald">EN</span> / <span class="text-slate-500 dark:text-slate-400">MM</span>
         </button>
 
-        <!-- Theme Toggle -->
-        <button id="themeToggle" type="button" aria-label="Toggle Theme" class="p-2 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-          <svg id="sunIcon" class="w-5 h-5 hidden dark:block text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
-          <svg id="moonIcon" class="w-5 h-5 block dark:hidden text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+        <button id="themeToggle" type="button" aria-label="Toggle Theme" class="p-2 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition cursor-pointer">
+          <span id="themeLabel" class="text-xs font-semibold">Dark</span>
         </button>
 
         <a href="#order" data-i18n="cta_order_top" class="bg-brand-emerald hover:bg-brand-emeraldDark text-white text-sm font-semibold px-4 py-2 rounded-lg transition shadow-sm">
@@ -108,7 +102,6 @@
         </div>
       </div>
 
-      <!-- Geometric Wireframe Illustration -->
       <div class="lg:col-span-6 relative">
         <div class="absolute -inset-4 bg-brand-emerald/15 blur-3xl rounded-full pointer-events-none"></div>
         <div class="relative rounded-2xl border-2 border-slate-900 dark:border-slate-700 bg-white dark:bg-slate-900 p-4 shadow-xl">
@@ -155,7 +148,7 @@
     </div>
   </section>
 
-  <!-- Live Demos Showcase Section -->
+  <!-- Live Demos -->
   <section id="demos" class="py-20">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
@@ -163,23 +156,19 @@
           <h2 data-i18n="demos_title" class="text-3xl font-heading font-extrabold">Live Website &amp; Web App Previews</h2>
           <p data-i18n="demos_desc" class="text-slate-600 dark:text-slate-400 mt-2">Filter by category and switch between Desktop and Mobile views inside the live preview modal.</p>
         </div>
-        <!-- Category Filter -->
         <div class="flex flex-wrap gap-2" id="filterButtons">
-          <button type="button" data-filter="all" data-i18n="filter_all" class="filter-btn active px-4 py-2 rounded-lg text-sm font-semibold bg-brand-emerald text-white transition">All</button>
-          <button type="button" data-filter="ecommerce" data-i18n="filter_ecommerce" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">E-Commerce</button>
-          <button type="button" data-filter="business" data-i18n="filter_business" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">Company / Business</button>
-          <button type="button" data-filter="webapp" data-i18n="filter_webapp" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">Booking / Web App</button>
+          <button type="button" data-filter="all" data-i18n="filter_all" class="filter-btn active px-4 py-2 rounded-lg text-sm font-semibold bg-brand-emerald text-white transition cursor-pointer">All</button>
+          <button type="button" data-filter="ecommerce" data-i18n="filter_ecommerce" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition cursor-pointer">E-Commerce</button>
+          <button type="button" data-filter="business" data-i18n="filter_business" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition cursor-pointer">Company / Business</button>
+          <button type="button" data-filter="webapp" data-i18n="filter_webapp" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition cursor-pointer">Booking / Web App</button>
         </div>
       </div>
 
-      <!-- Projects Grid -->
-      <div id="projectsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Cards injected by JavaScript -->
-      </div>
+      <div id="projectsGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </div>
   </section>
 
-  <!-- Packages Section -->
+  <!-- Packages -->
   <section id="packages" class="py-20 bg-slate-50 dark:bg-slate-900/50 border-y border-slate-200 dark:border-slate-800">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <div class="text-center max-w-2xl mx-auto mb-12">
@@ -188,7 +177,6 @@
       </div>
 
       <div class="grid md:grid-cols-3 gap-8">
-        <!-- Starter -->
         <div class="rounded-2xl bg-white dark:bg-[#0F172A] border border-slate-200 dark:border-slate-800 p-7 flex flex-col justify-between">
           <div>
             <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Starter</span>
@@ -201,11 +189,554 @@
               <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">✓</span> <span data-i18n="pkg1_f4">Fast Edge Hosting &amp; SSL</span></li>
             </ul>
           </div>
-          <button type="button" onclick="selectPackage('Starter Package')" data-i18n="pkg_btn" class="mt-8 w-full py-3 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-brand-emerald font-semibold text-sm transition">
+          <button type="button" onclick="selectPackage('Starter Package')" data-i18n="pkg_btn" class="mt-8 w-full py-3 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-brand-emerald font-semibold text-sm transition cursor-pointer">
             Select Package
           </button>
         </div>
 
-        <!-- Business Pro -->
         <div class="rounded-2xl bg-white dark:bg-[#0F172A] border-2 border-brand-emerald p-7 flex flex-col justify-between relative shadow-lg">
-          <span data-i18n="pkg2_badge" class="absolute -top-3 right-6 bg-brand-emerald text-white text-xs
+          <span data-i18n="pkg2_badge" class="absolute -top-3 right-6 bg-brand-emerald text-white text-xs font-bold px-3 py-1 rounded-full">Most Popular</span>
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-emerald">Business Pro</span>
+            <h3 data-i18n="pkg2_title" class="text-xl font-heading font-bold mt-1">E-Commerce &amp; Order System</h3>
+            <p data-i18n="pkg2_desc" class="text-sm text-slate-500 dark:text-slate-400 mt-2">Built for shops, restaurants, and businesses accepting online orders.</p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-700 dark:text-slate-300">
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">✓</span> <span data-i18n="pkg2_f1">Product Catalog &amp; Cart Flow</span></li>
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">✓</span> <span data-i18n="pkg2_f2">Admin Management View</span></li>
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">✓</span> <span data-i18n="pkg2_f3">Instant Order Alerts</span></li>
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">✓</span> <span data-i18n="pkg2_f4">Custom Domain Setup</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectPackage('Business Pro Package')" data-i18n="pkg_btn" class="mt-8 w-full py-3 rounded-xl bg-brand-emerald hover:bg-brand-emeraldDark text-white font-semibold text-sm transition cursor-pointer">
+            Select Package
+          </button>
+        </div>
+
+        <div class="rounded-2xl bg-white dark:bg-[#0F172A] border border-slate-200 dark:border-slate-800 p-7 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Custom Solution</span>
+            <h3 data-i18n="pkg3_title" class="text-xl font-heading font-bold mt-1">Custom Web Application</h3>
+            <p data-i18n="pkg3_desc" class="text-sm text-slate-500 dark:text-slate-400 mt-2">Tailored booking portals, dashboards, and database-backed tools.</p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-700 dark:text-slate-300">
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">✓</span> <span data-i18n="pkg3_f1">Custom Database &amp; Logic</span></li>
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">✓</span> <span data-i18n="pkg3_f2">User Roles &amp; Workflows</span></li>
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">✓</span> <span data-i18n="pkg3_f3">Cloud Storage Integration</span></li>
+              <li class="flex items-center gap-2"><span class="text-brand-emerald font-bold">✓</span> <span data-i18n="pkg3_f4">Ongoing Technical Support</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectPackage('Custom Web App')" data-i18n="pkg_btn" class="mt-8 w-full py-3 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-brand-emerald font-semibold text-sm transition cursor-pointer">
+            Select Package
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workflow -->
+  <section id="process" class="py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <h2 data-i18n="proc_heading" class="text-2xl sm:text-3xl font-heading font-extrabold text-center mb-10">How We Build Your Project</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-5 rounded-xl border border-slate-200 dark:border-slate-800">
+          <span class="w-8 h-8 rounded-lg bg-brand-emerald text-white font-bold flex items-center justify-center text-sm mb-3">1</span>
+          <h3 data-i18n="step1_title" class="font-heading font-bold">Scope &amp; Discovery</h3>
+          <p data-i18n="step1_desc" class="text-sm text-slate-600 dark:text-slate-400 mt-1">We align on your goals, pages, and required features.</p>
+        </div>
+        <div class="p-5 rounded-xl border border-slate-200 dark:border-slate-800">
+          <span class="w-8 h-8 rounded-lg bg-brand-emerald text-white font-bold flex items-center justify-center text-sm mb-3">2</span>
+          <h3 data-i18n="step2_title" class="font-heading font-bold">Live Preview</h3>
+          <p data-i18n="step2_desc" class="text-sm text-slate-600 dark:text-slate-400 mt-1">Review an interactive preview link before full rollout.</p>
+        </div>
+        <div class="p-5 rounded-xl border border-slate-200 dark:border-slate-800">
+          <span class="w-8 h-8 rounded-lg bg-brand-emerald text-white font-bold flex items-center justify-center text-sm mb-3">3</span>
+          <h3 data-i18n="step3_title" class="font-heading font-bold">Build &amp; Connect</h3>
+          <p data-i18n="step3_desc" class="text-sm text-slate-600 dark:text-slate-400 mt-1">We implement the UI, forms, and backend storage cleanly.</p>
+        </div>
+        <div class="p-5 rounded-xl border border-slate-200 dark:border-slate-800">
+          <span class="w-8 h-8 rounded-lg bg-brand-emerald text-white font-bold flex items-center justify-center text-sm mb-3">4</span>
+          <h3 data-i18n="step4_title" class="font-heading font-bold">Launch &amp; Handover</h3>
+          <p data-i18n="step4_desc" class="text-sm text-slate-600 dark:text-slate-400 mt-1">Publish live with domain setup and clear walkthroughs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Form -->
+  <section id="order" class="py-20 bg-slate-50 dark:bg-slate-900/50 border-t border-slate-200 dark:border-slate-800">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="rounded-2xl bg-white dark:bg-[#0F172A] border border-slate-200 dark:border-slate-800 p-6 sm:p-10 shadow-sm">
+        <div class="mb-8">
+          <h2 data-i18n="order_title" class="text-2xl sm:text-3xl font-heading font-extrabold">Place a Website Order</h2>
+          <p data-i18n="order_desc" class="text-slate-600 dark:text-slate-400 mt-2 text-sm">Fill out the details below and T&amp;N Web Studio will get back to you promptly.</p>
+        </div>
+
+        <form id="orderForm" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label data-i18n="label_name" class="block text-sm font-medium mb-1.5">Your Name *</label>
+              <input id="inputName" type="text" name="client_name" required placeholder="e.g. Alex / Ma Su" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-transparent focus:outline-none focus:border-brand-emerald" />
+            </div>
+            <div>
+              <label data-i18n="label_contact" class="block text-sm font-medium mb-1.5">Phone / Telegram / Email *</label>
+              <input id="inputContact" type="text" name="contact_info" required placeholder="e.g. +959... or @username" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-transparent focus:outline-none focus:border-brand-emerald" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label data-i18n="label_package" class="block text-sm font-medium mb-1.5">Package</label>
+              <select id="packageSelect" name="package_type" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0F172A] focus:outline-none focus:border-brand-emerald">
+                <option value="Starter Package">Starter Package (Landing / Profile)</option>
+                <option value="Business Pro Package">Business Pro (E-Commerce / Order)</option>
+                <option value="Custom Web App">Custom Web Application</option>
+              </select>
+            </div>
+            <div>
+              <label data-i18n="label_demo" class="block text-sm font-medium mb-1.5">Reference Demo (Optional)</label>
+              <input type="text" id="selectedDemoInput" name="reference_demo" placeholder="e.g. Modern E-Commerce Store" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-transparent focus:outline-none focus:border-brand-emerald" />
+            </div>
+          </div>
+
+          <div>
+            <label data-i18n="label_details" class="block text-sm font-medium mb-1.5">Project Requirements</label>
+            <textarea id="inputDetails" name="project_details" rows="4" placeholder="Tell us about your business and the features you need..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-transparent focus:outline-none focus:border-brand-emerald"></textarea>
+          </div>
+
+          <button type="submit" id="submitBtn" data-i18n="submit_btn" class="w-full py-3.5 rounded-xl bg-brand-emerald hover:bg-brand-emeraldDark text-white font-bold text-base transition shadow-md shadow-emerald-500/20 cursor-pointer">
+            Submit Order
+          </button>
+
+          <div id="formStatus" class="hidden p-4 rounded-xl text-sm font-medium"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 border-t border-slate-200 dark:border-slate-800 text-center text-sm text-slate-500 dark:text-slate-400">
+    <div class="max-w-6xl mx-auto px-4">
+      <p class="font-heading font-bold text-slate-900 dark:text-white text-base">T&amp;N Web Studio</p>
+      <p data-i18n="footer_tagline" class="mt-1">Modern Websites &amp; Custom Web Applications</p>
+      <p class="mt-4 text-xs">&copy; 2026 T&amp;N Web Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Preview Modal -->
+  <div id="previewModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex flex-col">
+    <div class="h-14 bg-white dark:bg-[#0F172A] border-b border-slate-200 dark:border-slate-800 px-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <span id="modalTitle" class="font-heading font-bold text-sm sm:text-base">Demo Preview</span>
+        <a id="modalExternalLink" href="#" target="_blank" data-i18n="modal_open_tab" class="text-xs text-brand-emerald hover:underline hidden sm:inline">Open in New Tab ↗</a>
+      </div>
+
+      <div class="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 p-1 rounded-lg">
+        <button id="desktopViewBtn" type="button" class="px-3 py-1 rounded-md text-xs font-semibold bg-white dark:bg-slate-700 shadow-sm transition cursor-pointer">Desktop</button>
+        <button id="mobileViewBtn" type="button" class="px-3 py-1 rounded-md text-xs font-semibold text-slate-600 dark:text-slate-300 transition cursor-pointer">Mobile</button>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="orderThisDemoBtn" type="button" data-i18n="modal_order_btn" class="bg-brand-emerald hover:bg-brand-emeraldDark text-white text-xs font-semibold px-3 py-1.5 rounded-lg transition cursor-pointer">
+          Order This Style
+        </button>
+        <button id="closeModalBtn" type="button" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 cursor-pointer">
+          ✕
+        </button>
+      </div>
+    </div>
+
+    <div class="flex-1 overflow-auto flex justify-center items-center p-2 sm:p-6">
+      <div id="iframeWrapper" class="w-full h-full bg-white rounded-xl overflow-hidden shadow-2xl border border-slate-700 transition-all duration-300">
+        <iframe id="previewIframe" src="" class="w-full h-full border-0" title="Live Website Preview"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      let currentLang = 'en';
+      let activeFilter = 'all';
+      let currentDemoTitle = '';
+
+      const translations = {
+        en: {
+          nav_demos: 'Live Demos',
+          nav_packages: 'Packages',
+          nav_process: 'Workflow',
+          nav_order: 'Order Now',
+          cta_order_top: 'Order Now',
+          hero_badge: 'Custom Websites & Web Apps',
+          hero_title: 'Build Modern Websites & <span class="text-brand-emerald">Web Apps</span> for Your Business',
+          hero_desc: 'Explore interactive live previews across desktop and mobile views, test real workflows, and place a custom website order in minutes.',
+          hero_btn_primary: 'Explore Live Demos',
+          hero_btn_secondary: 'Request a Quote',
+          demos_title: 'Live Website & Web App Previews',
+          demos_desc: 'Filter by category and switch between Desktop and Mobile views inside the live preview modal.',
+          filter_all: 'All',
+          filter_ecommerce: 'E-Commerce',
+          filter_business: 'Company / Business',
+          filter_webapp: 'Booking / Web App',
+          card_preview_overlay: 'Open Live Preview',
+          card_btn_preview: 'Preview',
+          card_btn_order: 'Order',
+          pkg_heading: 'Service Packages',
+          pkg_sub: 'Choose a package that matches your business goals and technical requirements.',
+          pkg1_title: 'Landing Page / Profile',
+          pkg1_desc: 'Ideal for presenting your brand, services, and contact channels cleanly.',
+          pkg1_f1: '1–3 Pages Responsive Design',
+          pkg1_f2: 'Mobile & Desktop Ready',
+          pkg1_f3: 'Direct Chat Integration',
+          pkg1_f4: 'Fast Edge Hosting & SSL',
+          pkg2_badge: 'Most Popular',
+          pkg2_title: 'E-Commerce & Order System',
+          pkg2_desc: 'Built for shops, restaurants, and businesses accepting online orders.',
+          pkg2_f1: 'Product Catalog & Cart Flow',
+          pkg2_f2: 'Admin Management View',
+          pkg2_f3: 'Instant Order Alerts',
+          pkg2_f4: 'Custom Domain Setup',
+          pkg3_title: 'Custom Web Application',
+          pkg3_desc: 'Tailored booking portals, dashboards, and database-backed tools.',
+          pkg3_f1: 'Custom Database & Logic',
+          pkg3_f2: 'User Roles & Workflows',
+          pkg3_f3: 'Cloud Storage Integration',
+          pkg3_f4: 'Ongoing Technical Support',
+          pkg_btn: 'Select Package',
+          proc_heading: 'How We Build Your Project',
+          step1_title: 'Scope & Discovery',
+          step1_desc: 'We align on your goals, pages, and required features.',
+          step2_title: 'Live Preview',
+          step2_desc: 'Review an interactive preview link before full rollout.',
+          step3_title: 'Build & Connect',
+          step3_desc: 'We implement the UI, forms, and backend storage cleanly.',
+          step4_title: 'Launch & Handover',
+          step4_desc: 'Publish live with domain setup and clear walkthroughs.',
+          order_title: 'Place a Website Order',
+          order_desc: 'Fill out the details below and T&N Web Studio will get back to you promptly.',
+          label_name: 'Your Name *',
+          ph_name: 'e.g. Alex / Ma Su',
+          label_contact: 'Phone / Telegram / Email *',
+          ph_contact: 'e.g. +959... or @username',
+          label_package: 'Package',
+          label_demo: 'Reference Demo (Optional)',
+          ph_demo: 'e.g. Modern E-Commerce Store',
+          label_details: 'Project Requirements',
+          ph_details: 'Tell us about your business and the features you need...',
+          submit_btn: 'Submit Order',
+          submitting_btn: 'Submitting...',
+          submit_success: 'Thank you! Your order has been received. We will contact you shortly.',
+          submit_pending_backend: 'Order form UI is ready. Connect the backend API (/api/order) and D1 database to save submissions.',
+          footer_tagline: 'Modern Websites & Custom Web Applications',
+          modal_open_tab: 'Open in New Tab ↗',
+          modal_order_btn: 'Order This Style'
+        },
+        my: {
+          nav_demos: 'Live Demos',
+          nav_packages: 'Packages',
+          nav_process: 'လုပ်ငန်းစဉ်',
+          nav_order: 'Order တင်ရန်',
+          cta_order_top: 'Order တင်မယ်',
+          hero_badge: 'Custom Websites & Web Apps',
+          hero_title: 'သင့်လုပ်ငန်းအတွက် ခေတ်မီပြီး မြန်ဆန်တဲ့ <span class="text-brand-emerald">Website &amp; Web App</span> များ',
+          hero_desc: 'Desktop နဲ့ Mobile View နှစ်မျိုးလုံးကို Live Preview ထဲမှာ စမ်းသပ်ကြည့်ရှုပြီး သင့်လုပ်ငန်းနဲ့ ကိုက်ညီမယ့် Website ကို အလွယ်တကူ အပ်နှံနိုင်ပါတယ်။',
+          hero_btn_primary: 'Live Demos ကြည့်မယ်',
+          hero_btn_secondary: 'ဈေးနှုန်းမေးမြန်းမယ်',
+          demos_title: 'Live Website & Web App Previews',
+          demos_desc: 'အမျိုးအစားခွဲပြီး Desktop / Mobile View ကို ကိုယ်တိုင်စမ်းသပ်ကြည့်ရှုနိုင်ပါသည်။',
+          filter_all: 'အားလုံး',
+          filter_ecommerce: 'E-Commerce',
+          filter_business: 'Company / Business',
+          filter_webapp: 'Booking / Web App',
+          card_preview_overlay: 'Live Preview ဝင်ကြည့်မယ်',
+          card_btn_preview: 'စမ်းကြည့်မည်',
+          card_btn_order: 'Order တင်မည်',
+          pkg_heading: 'ဝန်ဆောင်မှု Package များ',
+          pkg_sub: 'လုပ်ငန်းလိုအပ်ချက်နဲ့ ကိုက်ညီမယ့် Package ကို ရွေးချယ်နိုင်ပါတယ်။',
+          pkg1_title: 'Landing Page / Profile',
+          pkg1_desc: 'လုပ်ငန်းမိတ်ဆက်၊ ဝန်ဆောင်မှုနဲ့ ဆက်သွယ်ရန်လိပ်စာများကို သပ်ရပ်စွာ ပြသလိုသူများအတွက်',
+          pkg1_f1: '1–3 Pages Responsive Design',
+          pkg1_f2: 'Mobile & Desktop အပြည့်အဝ ကိုက်ညီမှု',
+          pkg1_f3: 'Direct Chat ချိတ်ဆက်မှု',
+          pkg1_f4: 'Fast Hosting & SSL',
+          pkg2_badge: 'လူကြိုက်အများဆုံး',
+          pkg2_title: 'E-Commerce & Order System',
+          pkg2_desc: 'ပစ္စည်းအရောင်းဆိုင်များ၊ စားသောက်ဆိုင်များနဲ့ Online Order လက်ခံလိုသူများအတွက်',
+          pkg2_f1: 'Product Catalog & Cart System',
+          pkg2_f2: 'Admin စီမံခန့်ခွဲမှု',
+          pkg2_f3: 'Order Notification ချိတ်ဆက်မှု',
+          pkg2_f4: 'Custom Domain ချိတ်ဆက်ပေးခြင်း',
+          pkg3_title: 'Custom Web Application',
+          pkg3_desc: 'Booking System၊ Dashboard နဲ့ Database စနစ် သီးသန့်ရေးဆွဲလိုသူများအတွက်',
+          pkg3_f1: 'Custom Database & Workflow',
+          pkg3_f2: 'User Roles & Access',
+          pkg3_f3: 'Cloud Storage ချိတ်ဆက်မှု',
+          pkg3_f4: 'ရေရှည် Technical Support',
+          pkg_btn: 'ဒီ Package ရွေးမယ်',
+          proc_heading: 'Order တင်ပြီးနောက် လုပ်ဆောင်ပေးမည့် အဆင့်ဆင့်',
+          step1_title: 'ဆွေးနွေးအတည်ပြုခြင်း',
+          step1_desc: 'လိုအပ်တဲ့ Page နဲ့ Feature များကို ဆွေးနွေးပါမည်။',
+          step2_title: 'Live Preview ပြသခြင်း',
+          step2_desc: 'Preview Link ဖြင့် စမ်းသပ်ကြည့်ရှုနိုင်ပါမည်။',
+          step3_title: 'စနစ်တကျ တည်ဆောက်ခြင်း',
+          step3_desc: 'UI၊ Form နဲ့ Database များကို တည်ဆောက်ပါမည်။',
+          step4_title: 'Live လွှင့်၍ လွှဲပြောင်းခြင်း',
+          step4_desc: 'Domain ချိတ်ဆက်ပြီး အသုံးပြုပုံ လွှဲပြောင်းပေးပါမည်။',
+          order_title: 'Website / Web App Order တင်ရန်',
+          order_desc: 'အောက်ပါ အချက်အလက်များကို ဖြည့်သွင်းပေးပို့ပါ။ T&N Web Studio မှ အမြန်ဆုံး ဆက်သွယ်ပေးပါမည်။',
+          label_name: 'သင့်အမည် *',
+          ph_name: 'ဥပမာ - ဦးအောင် / Ma Su',
+          label_contact: 'ဖုန်းနံပါတ် / Telegram / Email *',
+          ph_contact: '09xxxxxxxxx သို့မဟုတ် @username',
+          label_package: 'Package',
+          label_demo: 'နှစ်သက်ရာ နမူနာ Demo (ရှိလျှင်)',
+          ph_demo: 'ဥပမာ - Modern E-Commerce Store',
+          label_details: 'လိုအပ်သော Feature များ',
+          ph_details: 'လုပ်ငန်းအကြောင်းနဲ့ ထည့်သွင်းချင်တဲ့ Feature များကို ရေးပေးပါ...',
+          submit_btn: 'Order တင်သွင်းမည်',
+          submitting_btn: 'ပေးပို့နေပါသည်...',
+          submit_success: 'ကျေးဇူးတင်ပါတယ်! သင့် Order ကို လက်ခံရရှိပါပြီ။ မကြာမီ ပြန်လည်ဆက်သွယ်ပေးပါမည်။',
+          submit_pending_backend: 'Form UI အဆင်သင့်ဖြစ်ပါပြီ။ Database သိမ်းရန် Backend API (/api/order) ကို နောက်ပိုင်း ချိတ်ဆက်နိုင်ပါသည်။',
+          footer_tagline: 'Modern Websites & Custom Web Applications',
+          modal_open_tab: 'Tab အသစ်ဖြင့်ဖွင့်ရန် ↗',
+          modal_order_btn: 'ဒီပုံစံ Order တင်မယ်'
+        }
+      };
+
+      const projects = [
+        {
+          id: 'demo-1',
+          title: 'Modern E-Commerce Store',
+          category: 'ecommerce',
+          categoryLabel: 'E-Commerce',
+          desc_en: 'Online storefront with product catalog, shopping cart, and mobile-first checkout flow.',
+          desc_my: 'ပစ္စည်းအမျိုးအစားစုံ ရောင်းချနိုင်ပြီး Cart နှင့် Order System ပါဝင်သော Online Shop ဒီဇိုင်း',
+          demoUrl: 'https://example.com',
+          features: ['Cart & Checkout', 'Mobile Friendly', 'Fast Search']
+        },
+        {
+          id: 'demo-2',
+          title: 'Corporate & Agency Profile',
+          category: 'business',
+          categoryLabel: 'Company / Business',
+          desc_en: 'Clean company showcase for services, portfolio highlights, and client inquiries.',
+          desc_my: 'ကုမ္ပဏီဝန်ဆောင်မှုများနှင့် Portfolio များကို သပ်ရပ်စွာ ပြသနိုင်သော Website',
+          demoUrl: 'https://example.org',
+          features: ['Service Showcase', 'Contact Form', 'SEO Ready']
+        },
+        {
+          id: 'demo-3',
+          title: 'Appointment & Booking Web App',
+          category: 'webapp',
+          categoryLabel: 'Booking / Web App',
+          desc_en: 'Interactive scheduling web app for clinics, studios, and service appointments.',
+          desc_my: 'ဆေးခန်း၊ Studio နှင့် ဝန်ဆောင်မှုများအတွက် အချိန်ဇယား Booking တင်နိုင်သော စနစ်',
+          demoUrl: 'https://example.net',
+          features: ['Time Slot Picker', 'Instant Confirmation', 'Admin View']
+        }
+      ];
+
+      function updateThemeLabel() {
+        const isDark = document.documentElement.classList.contains('dark');
+        document.getElementById('themeLabel').textContent = isDark ? 'Light' : 'Dark';
+      }
+
+      document.getElementById('themeToggle').addEventListener('click', function () {
+        document.documentElement.classList.toggle('dark');
+        updateThemeLabel();
+      });
+
+      function applyLanguage(lang) {
+        currentLang = lang;
+        document.documentElement.lang = lang === 'my' ? 'my' : 'en';
+        const dict = translations[lang];
+
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key]) {
+            el.innerHTML = dict[key];
+          }
+        });
+
+        document.getElementById('inputName').placeholder = dict.ph_name;
+        document.getElementById('inputContact').placeholder = dict.ph_contact;
+        document.getElementById('selectedDemoInput').placeholder = dict.ph_demo;
+        document.getElementById('inputDetails').placeholder = dict.ph_details;
+        document.getElementById('langBadge').textContent = lang === 'en' ? 'EN' : 'MM';
+
+        renderProjects(activeFilter);
+      }
+
+      document.getElementById('langToggle').addEventListener('click', function () {
+        applyLanguage(currentLang === 'en' ? 'my' : 'en');
+      });
+
+      const projectsGrid = document.getElementById('projectsGrid');
+      function renderProjects(filter) {
+        activeFilter = filter || 'all';
+        const dict = translations[currentLang];
+        const filtered = activeFilter === 'all' ? projects : projects.filter(function (p) { return p.category === activeFilter; });
+
+        projectsGrid.innerHTML = filtered.map(function (project) {
+          return (
+            '<div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 overflow-hidden flex flex-col justify-between hover:border-brand-emerald transition group">' +
+              '<div>' +
+                '<div class="h-44 bg-slate-100 dark:bg-slate-800 p-4 flex flex-col justify-between border-b border-slate-200 dark:border-slate-700 relative overflow-hidden">' +
+                  '<div class="flex items-center justify-between">' +
+                    '<div class="flex gap-1.5">' +
+                      '<span class="w-2.5 h-2.5 rounded-full bg-slate-400"></span>' +
+                      '<span class="w-2.5 h-2.5 rounded-full bg-slate-400"></span>' +
+                      '<span class="w-2.5 h-2.5 rounded-full bg-brand-emerald"></span>' +
+                    '</div>' +
+                    '<span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-white dark:bg-slate-900 text-brand-emerald border border-emerald-200 dark:border-emerald-800">' +
+                      project.categoryLabel +
+                    '</span>' +
+                  '</div>' +
+                  '<div class="my-auto text-center">' +
+                    '<span class="font-heading font-bold text-lg text-slate-800 dark:text-slate-200">' + project.title + '</span>' +
+                  '</div>' +
+                  '<button type="button" data-preview-id="' + project.id + '" class="preview-open-btn w-full py-2 rounded-lg bg-slate-900 dark:bg-brand-emerald text-white text-xs font-semibold opacity-95 group-hover:opacity-100 transition cursor-pointer">' +
+                    dict.card_preview_overlay +
+                  '</button>' +
+                '</div>' +
+                '<div class="p-5">' +
+                  '<h3 class="font-heading font-bold text-lg">' + project.title + '</h3>' +
+                  '<p class="text-sm text-slate-600 dark:text-slate-400 mt-1.5 leading-relaxed">' + (currentLang === 'my' ? project.desc_my : project.desc_en) + '</p>' +
+                  '<div class="flex flex-wrap gap-1.5 mt-4">' +
+                    project.features.map(function (f) {
+                      return '<span class="text-xs px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">' + f + '</span>';
+                    }).join('') +
+                  '</div>' +
+                '</div>' +
+              '</div>' +
+              '<div class="px-5 pb-5 pt-2 flex gap-2">' +
+                '<button type="button" data-preview-id="' + project.id + '" class="preview-open-btn flex-1 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-brand-emerald text-xs font-semibold transition cursor-pointer">' +
+                  dict.card_btn_preview +
+                '</button>' +
+                '<button type="button" data-demo-title="' + project.title + '" class="demo-order-btn flex-1 py-2.5 rounded-xl bg-brand-emerald hover:bg-brand-emeraldDark text-white text-xs font-semibold transition cursor-pointer">' +
+                  dict.card_btn_order +
+                '</button>' +
+              '</div>' +
+            '</div>'
+          );
+        }).join('');
+
+        projectsGrid.querySelectorAll('.preview-open-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            openPreview(btn.getAttribute('data-preview-id'));
+          });
+        });
+
+        projectsGrid.querySelectorAll('.demo-order-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            orderDemo(btn.getAttribute('data-demo-title'));
+          });
+        });
+      }
+
+      document.querySelectorAll('.filter-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.filter-btn').forEach(function (b) {
+            b.classList.remove('bg-brand-emerald', 'text-white');
+            b.classList.add('bg-slate-100', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300');
+          });
+          btn.classList.remove('bg-slate-100', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300');
+          btn.classList.add('bg-brand-emerald', 'text-white');
+          renderProjects(btn.getAttribute('data-filter'));
+        });
+      });
+
+      const previewModal = document.getElementById('previewModal');
+      const previewIframe = document.getElementById('previewIframe');
+      const iframeWrapper = document.getElementById('iframeWrapper');
+      const modalTitle = document.getElementById('modalTitle');
+      const modalExternalLink = document.getElementById('modalExternalLink');
+
+      function openPreview(projectId) {
+        const project = projects.find(function (p) { return p.id === projectId; });
+        if (!project) return;
+        currentDemoTitle = project.title;
+        modalTitle.textContent = project.title;
+        modalExternalLink.href = project.demoUrl;
+        previewIframe.src = project.demoUrl;
+        setDesktopView();
+        previewModal.classList.remove('hidden');
+      }
+
+      document.getElementById('closeModalBtn').addEventListener('click', function () {
+        previewModal.classList.add('hidden');
+        previewIframe.src = '';
+      });
+
+      const desktopViewBtn = document.getElementById('desktopViewBtn');
+      const mobileViewBtn = document.getElementById('mobileViewBtn');
+
+      function setDesktopView() {
+        iframeWrapper.style.width = '100%';
+        desktopViewBtn.classList.add('bg-white', 'dark:bg-slate-700', 'shadow-sm');
+        mobileViewBtn.classList.remove('bg-white', 'dark:bg-slate-700', 'shadow-sm');
+      }
+
+      function setMobileView() {
+        iframeWrapper.style.width = '390px';
+        mobileViewBtn.classList.add('bg-white', 'dark:bg-slate-700', 'shadow-sm');
+        desktopViewBtn.classList.remove('bg-white', 'dark:bg-slate-700', 'shadow-sm');
+      }
+
+      desktopViewBtn.addEventListener('click', setDesktopView);
+      mobileViewBtn.addEventListener('click', setMobileView);
+
+      document.getElementById('orderThisDemoBtn').addEventListener('click', function () {
+        previewModal.classList.add('hidden');
+        previewIframe.src = '';
+        orderDemo(currentDemoTitle);
+      });
+
+      function orderDemo(title) {
+        document.getElementById('selectedDemoInput').value = title;
+        document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+      }
+
+      window.selectPackage = function (pkgName) {
+        document.getElementById('packageSelect').value = pkgName;
+        document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
+      };
+
+      document.getElementById('orderForm').addEventListener('submit', async function (e) {
+        e.preventDefault();
+        const dict = translations[currentLang];
+        const submitBtn = document.getElementById('submitBtn');
+        const formStatus = document.getElementById('formStatus');
+        const formData = new FormData(e.target);
+        const payload = Object.fromEntries(formData.entries());
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = dict.submitting_btn;
+
+        try {
+          const res = await fetch('/api/order', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+
+          if (res.ok) {
+            formStatus.className = 'p-4 rounded-xl text-sm font-medium bg-emerald-50 dark:bg-emerald-950/60 text-brand-emerald border border-emerald-200 dark:border-emerald-800';
+            formStatus.textContent = dict.submit_success;
+            e.target.reset();
+          } else {
+            throw new Error('Server response not ok');
+          }
+        } catch (err) {
+          formStatus.className = 'p-4 rounded-xl text-sm font-medium bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800';
+          formStatus.textContent = dict.submit_pending_backend;
+        } finally {
+          formStatus.classList.remove('hidden');
+          submitBtn.disabled = false;
+          submitBtn.textContent = dict.submit_btn;
+        }
+      });
+
+      updateThemeLabel();
+      renderProjects('all');
+    })();
+  </script>
+</body>
+</html>
