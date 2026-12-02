@@ -395,6 +395,68 @@ a { color: inherit; }
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
 
+/* Editorial image-led refresh */
+.hero-art { isolation: isolate; align-items: flex-end; justify-content: flex-start; padding: 0 0 30px 10px; background: radial-gradient(ellipse at 70% 24%, #f7b37d 0 12%, transparent 45%), linear-gradient(135deg, #7a9e79, #d6c5a6 58%, #e66d55); }
+.hero-photograph { position: absolute; z-index: -1; top: 4%; right: 2%; width: 82%; height: 82%; object-fit: cover; border-radius: 42% 42% 12px 12px; box-shadow: 0 24px 55px color-mix(in srgb, var(--ink) 18%, transparent); }
+.hero-art::after { content: ""; position: absolute; z-index: -1; width: 95px; height: 95px; top: 7%; left: 5%; background: var(--mint); border-radius: 50%; opacity: .8; filter: blur(1px); }
+.hero-note-card { width: min(70%, 245px); min-height: 244px; margin: 0 0 4px; padding: 20px 21px; transform: rotate(-5deg); box-shadow: 12px 14px 0 color-mix(in srgb, var(--ink) 16%, transparent), 0 12px 35px #0002; }
+.hero-note-card b { font-size: clamp(23px, 2.4vw, 30px); }
+.hero-orbit { border-width: 2px; border-color: color-mix(in srgb, var(--coral) 68%, transparent); }
+.hero-spark { color: #ee8b32; }
+.work-section { background-image: radial-gradient(ellipse at 4% 4%, color-mix(in srgb, var(--coral) 12%, transparent), transparent 34%), radial-gradient(ellipse at 96% 70%, color-mix(in srgb, var(--mint) 24%, transparent), transparent 32%); }
+.concept-grid { gap: 38px 28px; }
+.concept-card { position: relative; }
+.preview-art { border-radius: 8px; aspect-ratio: 1.18 / 1; box-shadow: 0 10px 24px color-mix(in srgb, var(--ink) 8%, transparent); transition: transform .28s ease, box-shadow .28s ease; }
+.preview-art--table { background: linear-gradient(135deg, #d48656, #e9c5a1 44%, #617b62); }
+.preview-art--morrow { background: linear-gradient(135deg, #385b70, #9cab86 52%, #d59a76); }
+.preview-art--rituals { background: linear-gradient(135deg, #e89173, #f2d3a5 51%, #81a58d); }
+.preview-art--dashboard { background: linear-gradient(135deg, #29413b, #87a685 52%, #df795f); }
+.concept-card:hover .preview-art { transform: translateY(-5px); box-shadow: 0 20px 36px color-mix(in srgb, var(--ink) 16%, transparent); }
+.concept-photo { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .5s cubic-bezier(.2,.75,.25,1); }
+.concept-card:hover .concept-photo { transform: scale(1.045); }
+.preview-art::after { content: ""; position: absolute; z-index: 1; inset: 0; pointer-events: none; background: linear-gradient(180deg, #16191b26 0%, transparent 30%, #16191b08 45%, #101314b8 100%); }
+.browser-bar { z-index: 4; top: 13px; left: 14px; right: 14px; height: 30px; padding: 0 11px; border: 1px solid #ffffff78; border-radius: 30px; background: #fffef2ed; box-shadow: 0 4px 12px #0002; }
+.browser-bar > span { width: 6px; height: 6px; }
+.browser-bar > i { font-size: 7px; padding: 3px 25px; }
+.concept-image-stamp { position: absolute; z-index: 2; left: clamp(16px, 2.2vw, 28px); bottom: 20%; max-width: 80%; color: white; text-shadow: 0 2px 12px #0008; }
+.concept-image-stamp > span { display: block; margin-bottom: 7px; font-size: clamp(7px, .75vw, 9px); letter-spacing: .14em; font-weight: 700; }
+.concept-image-stamp > b { display: block; max-width: 360px; font-family: Georgia, serif; font-size: clamp(25px, 3.1vw, 42px); line-height: .98; letter-spacing: -.04em; font-weight: 500; }
+.concept-photo-index { position: absolute; z-index: 3; bottom: 13px; right: 16px; color: #fff; font-size: 8px; letter-spacing: .15em; font-weight: 700; text-shadow: 0 1px 6px #000b; }
+.concept-meta { margin-top: 17px; }
+.concept-meta h3 { font-size: 21px; }
+.concept-tag { color: var(--coral-strong); }
+.services-section { position: relative; background: radial-gradient(ellipse at 10% 35%, color-mix(in srgb, var(--mint) 16%, transparent), transparent 35%); }
+.service-row { padding: 25px 16px; margin-left: -16px; margin-right: -16px; transition: background .2s ease, transform .2s ease; }
+.service-row:hover { background: color-mix(in srgb, var(--coral) 7%, var(--paper)); transform: translateX(4px); }
+.service-icon { background: color-mix(in srgb, var(--coral) 9%, var(--paper)); }
+.process-section { background-image: radial-gradient(ellipse at 93% 8%, color-mix(in srgb, var(--coral) 15%, transparent), transparent 31%); }
+.process-card { transition: background-color .2s ease; }
+.process-card:hover { background: color-mix(in srgb, var(--mint) 12%, transparent); }
+.step-orbit--1 { background: color-mix(in srgb, var(--coral) 10%, transparent); }
+.step-orbit--2 { background: color-mix(in srgb, var(--mint) 22%, transparent); }
+.inquiry-card { border-radius: 8px; box-shadow: 12px 14px 0 color-mix(in srgb, var(--coral) 13%, transparent), 0 18px 38px color-mix(in srgb, var(--ink) 7%, transparent); }
+
+@media (max-width: 960px) {
+  .hero-art { padding-left: 2px; }
+  .hero-note-card { width: min(77%, 225px); min-height: 222px; }
+  .concept-image-stamp > b { font-size: clamp(22px, 4vw, 34px); }
+}
+@media (max-width: 700px) {
+  .hero-art { align-items: flex-end; justify-content: flex-start; min-height: 330px; padding: 0 0 20px 14px; transform: none; margin: 12px -6px 0; width: calc(100% + 12px); }
+  .hero-photograph { top: 0; right: 1%; width: 84%; height: 86%; border-radius: 40% 40% 10px 10px; }
+  .hero-note-card { width: 61%; min-height: 205px; padding: 16px 17px; }
+  .hero-note-card b { font-size: 23px; }
+  .hero-note-card small { font-size: 7px; }
+  .hero-art::after { width: 65px; height: 65px; }
+  .preview-art { aspect-ratio: 1.25 / 1; }
+  .concept-image-stamp { bottom: 19%; left: 18px; }
+  .concept-image-stamp > span { font-size: 7px; }
+  .concept-image-stamp > b { font-size: clamp(28px, 8vw, 39px); }
+  .browser-bar { top: 10px; left: 10px; right: 10px; height: 28px; }
+  .service-row { margin-left: -8px; margin-right: -8px; padding: 18px 8px; }
+  .inquiry-card { box-shadow: 6px 8px 0 color-mix(in srgb, var(--coral) 13%, transparent), 0 14px 28px color-mix(in srgb, var(--ink) 7%, transparent); }
+}
+
 .brand-lockup { display: inline-flex; align-items: center; }
 .brand-logo { display: block; width: 124px; height: 44px; object-fit: contain; }
 @media (max-width: 700px) { .brand-logo { width: 108px; height: 38px; } }

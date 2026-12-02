@@ -219,6 +219,12 @@ const copy = {
 type Copy = (typeof copy)[Locale];
 
 const conceptVisuals = ["table", "morrow", "rituals", "dashboard"] as const;
+const conceptImages = [
+  "/manus-storage/public/async-images/N5XDsVC2hCE1XHCGOVe5eE/image-2.webp",
+  "/manus-storage/public/async-images/N5XDsVC2hCE1XHCGOVe5eE/image-3.webp",
+  "/manus-storage/public/async-images/N5XDsVC2hCE1XHCGOVe5eE/image-4.webp",
+  "/manus-storage/public/async-images/N5XDsVC2hCE1XHCGOVe5eE/image-5.webp",
+];
 
 function BrandMark({ theme }: { theme: "light" | "dark" }) {
   return (
@@ -228,14 +234,17 @@ function BrandMark({ theme }: { theme: "light" | "dark" }) {
   );
 }
 
-function PreviewArt({ variant }: { variant: (typeof conceptVisuals)[number] }) {
+function PreviewArt({ variant, locale }: { variant: (typeof conceptVisuals)[number]; locale: Locale }) {
+  const image = conceptImages[conceptVisuals.indexOf(variant)];
+  const stampLines = locale === "en"
+    ? ["Gather around something good.", "Give good work a home.", "Everyday, a little brighter.", "A clearer kind of workspace."]
+    : ["အတူဆုံဖို့ နေရာကောင်းလေး။", "လက်ရာကောင်းတို့၏ နေရာ။", "နေ့စဉ်ဘဝမှာ ပျော်ရွှင်မှု။", "အလုပ်တွေ ပိုရှင်းလင်းစေပါ။"];
   return (
     <div className={`preview-art preview-art--${variant}`} aria-hidden="true">
-      <div className="browser-bar"><span /><span /><span /><i>yourstory.site</i><b>↗</b></div>
-      {variant === "table" && <div className="site-preview table-preview"><small>FRESH FROM THE KITCHEN</small><b>GOOD FOOD,<br/>GOOD COMPANY.</b><span>Seasonal plates · Slow Sunday</span><i>EXPLORE OUR MENU&nbsp; ↗</i><div className="plate-art"><span /></div><em>01 / 04</em></div>}
-      {variant === "morrow" && <div className="site-preview morrow-preview"><div className="mini-nav"><b>MORROW<br/>OBJECTS</b><span>Objects with a point of view.</span><i>MENU&nbsp; +</i></div><div className="morrow-stage"><span className="vase vase-a"/><span className="vase vase-b"/><span className="morrow-sun"/><b>Form<br/>follows<br/>feeling.</b></div><small>STUDIO NOTES &nbsp; — &nbsp; NO. 003</small></div>}
-      {variant === "rituals" && <div className="site-preview rituals-preview"><header><b>little rituals <span>✳</span></b><i>SHOP &nbsp; ABOUT &nbsp; BAG (0)</i></header><div className="ritual-copy"><small>A LITTLE JOY, EVERY DAY</small><b>Make space<br/>for the good<br/>little things.</b><span>Thoughtful objects for everyday living.</span><i>FIND YOUR FAVOURITE &nbsp; →</i></div><div className="product-art"><div className="product-cup"/><div className="product-vase"/><span>new arrivals ↗</span></div><footer>MADE WITH CARE &nbsp; · &nbsp; SHIPPED WITH LOVE</footer></div>}
-      {variant === "dashboard" && <div className="site-preview dashboard-preview"><div className="dashboard-top"><b>fieldnotes <span>/ workspace</span></b><i>AL <small>↗</small></i></div><div className="dashboard-layout"><aside><small>YOUR SPACE</small><b>▦ &nbsp; Overview</b><span>□ &nbsp; Projects</span><span>◷ &nbsp; Schedule</span><span>⚙ &nbsp; Settings</span></aside><section><small>MONDAY, OCTOBER 12</small><h4>Good morning, Aye.</h4><p>Here’s what’s happening with your team.</p><div className="dashboard-stats"><div><small>IN PROGRESS</small><b>04</b></div><div><small>THIS WEEK</small><b>12<span>%</span></b></div><div><small>UP NEXT</small><b>03</b></div></div><div className="dashboard-chart"><small>WEEKLY ACTIVITY</small><div>{[25,40,33,58,45,74,54,85,62,72,48,91].map((height, i) => <i style={{ height: `${height}%` }} key={i}/>)}</div></div></section></div></div>}
+      <img className="concept-photo" src={image} alt="" loading="lazy" onError={(event) => { event.currentTarget.style.display = "none"; }} />
+      <div className="browser-bar"><span /><span /><span /><i>{variant === "dashboard" ? "fieldnotes.app" : "yourstory.site"}</i><b>↗</b></div>
+      <div className="concept-image-stamp"><span>{locale === "en" ? "MADE FOR YOUR NEXT CHAPTER" : "သင့်စိတ်ကူးအတွက် ဖန်တီးထားသည်"}</span><b>{stampLines[conceptVisuals.indexOf(variant)]}</b></div>
+      <span className="concept-photo-index">T/N · 0{conceptVisuals.indexOf(variant) + 1}</span>
     </div>
   );
 }
@@ -341,6 +350,7 @@ export default function Home() {
           <div className="hero-actions"><button className="button-primary" onClick={() => goToInquiry()}>{t.primaryCta}<ArrowUpRight size={17}/></button><a className="text-link" href="#work">{t.explore}<ArrowDown size={15}/></a></div>
         </div>
         <div className="hero-art" aria-hidden="true">
+          <img className="hero-photograph" src="/manus-storage/public/async-images/N5XDsVC2hCE1XHCGOVe5eE/image-1.webp" alt="" onError={(event) => { event.currentTarget.style.display = "none"; }} />
           <div className="hero-orbit orbit-one"/><div className="hero-orbit orbit-two"/>
           <div className="hero-note-card"><span>{t.studioTag}</span><b>{t.heroStamp.split("\n").map((line, i) => <span key={i}>{line}</span>)}</b><small>{t.stampCaption}</small></div>
           <div className="hero-spark"><Sparkles size={28}/></div><div className="hero-coordinate">{locale === "en" ? "CREATIVE · DIGITAL · T/N" : "ဖန်တီးမှု · ဒစ်ဂျစ်တယ် · T/N"}</div>
@@ -351,7 +361,7 @@ export default function Home() {
       <section className="work-section section-pad" id="work">
         <div className="section-heading-row"><div><p className="section-label coral-label"><span>01</span> / {t.kickerWork}</p><h2>{t.workHeading.split("\n").map((line, i) => <span key={i}>{line}<br/></span>)}</h2></div><p className="section-intro">{t.workIntro}</p></div>
         <div className="concept-grid">{t.concepts.map((concept, index) => <article className={`concept-card concept-card--${conceptVisuals[index]}`} key={concept.name}>
-          <PreviewArt variant={conceptVisuals[index]}/>
+          <PreviewArt variant={conceptVisuals[index]} locale={locale}/>
           <div className="concept-meta"><div><span className="concept-tag">{concept.tag}</span><h3>{concept.name}</h3></div><button className="round-arrow" aria-label={`${t.startHere} ${concept.name}`} onClick={() => goToInquiry(concept.label)}><ArrowUpRight size={18}/></button></div>
           <p className="concept-desc">{concept.desc}</p><button className="concept-cta" onClick={() => goToInquiry(concept.label)}>{t.startHere}<ArrowRight size={15}/></button>
         </article>)}</div>
